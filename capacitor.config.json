@@ -1,0 +1,9 @@
+{
+  "appId": "app.bobrovka.kids",
+  "appName": "Бобровка",
+  "webDir": "www",
+  "backgroundColor": "#5BB9DEff",
+  "loggingBehavior": "debug",
+  "zoomEnabled": false,
+  "android": { "webContentsDebuggingEnabled": false }
+}

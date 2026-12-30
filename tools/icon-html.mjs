@@ -1,0 +1,2 @@
+import { beaver } from '../src/beaver.js';
+export const icon = (s, k, r, bare, sky = '#FFC96B') => `<div style="width:${s}px;height:${s}px;border-radius:${r}px;overflow:hidden;position:relative;${bare ? '' : `background:linear-gradient(${sky} 0 55%,#FFF0D2 74%)`}">${bare ? '' : '<div style="position:absolute;left:-20%;width:140%;height:60%;top:78%;border-radius:50%;background:#5BB9DE"></div>'}<div style="position:absolute;width:${s * k}px;left:${s * (1 - k) / 2}px;top:${s * (bare ? .5 : .52) - s * k * .5}px">${beaver()}</div></div>`;

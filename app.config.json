@@ -1,0 +1,18 @@
+{
+  "appId": "app.bobrovka.kids",
+  "appName": "Бобровка",
+  "version": "1.0.0",
+  "versionCode": 1,
+  "keyPrefix": "BR",
+  "priceMonth": 149,
+  "priceYear": 890,
+  "developer": "Adam",
+  "supportEmail": "adamsinov85@gmail.com",
+  "privacyUrl": "",
+  "buyMonthUrl": "",
+  "buyYearUrl": "",
+  "keyPublic": {
+    "x": "zAbkR_tvaNJVzMJ1v1dt5XjueO2tBpzvd5nEuqyO7BU",
+    "y": "HiZ2WcKVDAyXyE3VwSjFUyPqemOdXodEnkF-nGbuZMg"
+  }
+}

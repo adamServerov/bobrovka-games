@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Бобровка Ultra</string>
+    <string name="title_activity_main">Бобровка Ultra</string>
+    <color name="ic_launcher_background">#C9A2F2</color>
+</resources>

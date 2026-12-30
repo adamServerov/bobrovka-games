@@ -1,0 +1,44 @@
+Русский
+wait:1
+shot:1-home-ru
+Пекарня
+wait:1
+key:4
+English
+wait:1
+shot:1-home-en
+Bakery|Пекарня
+wait:2
+shot:2-bakery
+pink cream|розовый крем
+key:4
+Delivery van|Фургон
+wait:2
+Right|Вправо
+Go|Поехали
+wait:1
+shot:3-van
+key:4
+Shop|Магазин
+wait:2
+Coin 1|Монета 1
+shot:4-shop
+key:4
+Water pipes|Водопровод
+wait:1
+shot:5-gate
+key:4
+key:4
+restart
+shot:6-restarted
+sideways
+Jigsaw|Пазл
+wait:1
+shot:7-sideways
+Back|Назад
+wait:1
+Painting|Раскраска
+wait:1
+shot:8-sideways-paint
+Back|Назад
+upright
