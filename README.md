@@ -11,7 +11,7 @@ Fourteen hands-on games for children aged 3–8 in the river town of Bobrik the 
 | `static` | Page, icons, pictures |
 | `android` | Android project (Capacitor) |
 | `Publishing` | Texts, pictures and guides for each platform |
-| `tools` | Premium keys, icons, Android settings |
+| `tools` | Premium keys, icons, store pictures, promo video, Android settings |
 | `test` | Checks |
 
 `app.config.json` holds your name, e-mail, prices and payment links.
